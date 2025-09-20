@@ -1,0 +1,62 @@
+Suprad Suresh Parashar
+Tempe, AZ, USA | (602) 552-2791 | suprad.s.parashar@gmail.com | linkedin.com/in/supradparashar/ | github.com/suprad-parashar
+PROFILE SUMMARY
+Java Backend Engineer with hands-on experience building high-performance microservices using Spring Boot, Kafka, and AWS. At Amazon, engineered
+fault-tolerant systems and optimized critical data flows processing over a terabyte daily. Combines deep Spring ecosystem expertise with cloud-native
+design to deliver resilient, scalable backend services that drive real business value.
+EXPERIENCE
+Software Development Engineer March 2022 – March 2023
+Amazon Bengaluru, India
+• Reduced deployment overhead by designing HLDs/LLDs and consolidating 10+ fragmented Lambda functions into a single Scala-based pipeline,
+automating infrastructure with Terraform and CI/CD with Jenkins.
+• Enhanced model freshness for recommendation systems by building an ETL data pipeline using Spark and EMR to process 1.3 TB of daily logs.
+• Reduced API load by 25% and stabilized system behavior by redesigning schemas and automating logging with Lambda & Step Functions.
+• Ensured zero-downtime during Prime Day by developing stress tests, validations, and CloudWatch monitors, earning recognition from leadership.
+• Collaborated with PMs & designers to prioritize A/B experiments based on user behavior, shaping decisions for onboarding improvements.
+Backend Engineer July 2021 – March 2022
+314e Healthcare Bengaluru, India
+• Improved data interoperability by building a Java Spring Boot microservice to convert CCD messages to FHIR, enabling processing of 10,000+
+EHR records across various health providers.
+• Reduced healthcare message processing time by 20% by developing a high-throughput routing service with Apache Camel, Kafka, & Spring Boot.
+• Accelerated conformance profile creation by 3x by reducing HL7 v2 schema size by 80% through a custom XML simplification module in Java.
+• Automated legacy healthcare schema transformations to modern standards like FHIR and HL7 v2 and improved EHR interoperability by building
+a Java Spring MVC microservice to generate POJOs at runtime, improving integration accuracy and speed.
+• Designed and deployed a ReST API using Spring Boot to streamline inter-service communication in a healthcare data pipeline, reducing latency.
+• Delivered production-ready healthcare microservices across 6+ Agile sprints by actively participating in sprint planning and standups.
+Software Development Intern March 2021 – April 2021
+Betsol Bengaluru, India
+• Reduced onboarding setup time by 70% by building a C# .NET tool to automate Windows theme migration via one-click ThemeX deployments.
+• Improved compliance and cut manual secret handling by 60% by deploying HashiCorp Vault on Azure Kubernetes Services (AKS) Clusters.
+Software Development Intern May 2020 – June 2020
+Ritzzy Radio Bengaluru, India
+• Achieved 40% faster data retrieval and reduced redundant calls by 20% by tuning REST APIs with Spring Boot, caching, and Parse Server.
+• Increased test coverage to 100% and reduced bugs by 30% by automating testing with JUnit, Espresso and integrating Firebase Crashlytics.
+ACADEMIC PROJECTS
+Prepify: An LLM-Based Mock Interview Prep Assistant
+• Built a scalable AWS-hosted PaaS for voice-based interview prep using React, Redux, and WebSockets for real-time feedback.
+• Integrated AWS Transcribe, Polly, and OpenAI to enable real-time audio transcription, speech synthesis, and AI-driven responses.
+• Developed a ReST API using Node.js to manage backend audio processing workflows, including audio conversion and metadata handling.
+Cloud-Integrated Generative Image Restoration System
+• Built a VAE-based model in PyTorch to restore watermarked images and generate clean, artifact-free outputs for large-scale image datasets.
+• Deployed a cloud-native inference pipeline on AWS via Java SDKs using EC2, S3, & SQS to enable fast, scalable image restoration at low latency.
+• Automated infrastructure provisioning with Terraform to ensure reproducible cloud deployments and minimize manual setup effort.
+LLM-Based Chatbot for Semantic FAQ and SQL Query Answering
+• Built a chatbot to convert prompts into SQL using agentic AI using LangChain and OpenAI, enabling accurate data retrieval from RDBMS tables.
+• Designed a FastAPI backend with Redis and PostgreSQL to enable low-latency real-time query routing while maintaining system scalability.
+• Integrated vector search with Chain-of-Thought prompting and fallback logic to ensure high semantic accuracy for FAQ and query handling.
+TECHNICAL SKILLS
+Programming Languages: Java, Python, Javascript, Bash, C#, C/C++
+Java Libraries and Frameworks: Spring/Spring Boot, Hibernate, Maven, Gradle
+Backend Frameworks and Tools: Kafka, Docker, Kubernetes, Git, Redis, Spark, Jenkins, RabbitMQ, ActiveMQ
+Web and API Tools: React, HTML, CSS, REST, FastAPI, GraphQL, gRPC, WebSockets, Node.js
+Other Tools: Visual Studio, Jira, Cursor, Arduino, IoT
+Cloud Technologies: AWS (EC2, ECS, S3, Lambda, API Gateway, IAM, CloudFormation, CodePipeline), Firebase, Azure (AKS), Terraform
+Databases: RDBMS (PostgreSQL, MySQL), NoSQL (MongoDB, DynamoDB), Vector (Elastic Search)
+Machine Learning Libraries: PyTorch, Keras, Tensorflow, Pandas, Numpy, Scikit Learn
+Testing Libraries: Selenium, JUnit, Cypress, Mockito
+EDUCATION
+Arizona State University - Master of Science in Computer Science (GPA: 3.90/4.00) Visvesvaraya Technological University - Bachelor of Engineering in Information Science (GPA: 3.46/4.00) AWARDS AND ACHIEVEMENTS
+August 2023 - May 2025
+August 2017 - July 2021
+• Secured 2nd place for the ‘SnapDrobe’ project in the Snapchat Track at LA Hacks 2025, competing against 172 teams and over 800 participants.
+• Won the AI Innovation Award for the “Prepify” project at Sunhacks 2024 Hackathon competing against 168 teams and 600 students.
